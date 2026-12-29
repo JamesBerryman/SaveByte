@@ -12,6 +12,7 @@
   --danger-bg: #f8ebe6;
   --crash: #0c4a6e;
   --spyro: #3d2a62;
+  --kirby: #9f1239;
   --shadow: 0 1px 0 rgba(28, 25, 21, 0.04);
   --serif: "Source Serif 4", Palatino, "Iowan Old Style", Georgia, serif;
   --sans: "Source Sans 3", "Segoe UI", sans-serif;
@@ -329,6 +330,10 @@ h3 {
   border-top-color: var(--spyro);
 }
 
+.card.kirby {
+  border-top-color: var(--kirby);
+}
+
 .card h2 {
   font-size: 1.7rem;
 }
@@ -414,6 +419,10 @@ h3 {
 
 .project.spyro .feature-list li::before {
   background: var(--spyro);
+}
+
+.project.kirby .feature-list li::before {
+  background: var(--kirby);
 }
 
 .shots {

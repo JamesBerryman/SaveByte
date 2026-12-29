@@ -6,7 +6,7 @@ Static website for SaveByte, James Berryman’s small UK brand for the school IT
 - [CRASH](crash.html) (Chromebook repairs, assets, loans and storage), [Spyro](spyro.html) (the library desk), [Kirby](kirby.html) (print and reprographics) and [Bytes](bytes.html) are in the top menu. `projects.html` redirects to the home page.
 - Contact posts a form to [Formspree](https://formspree.io).
 
-The apps themselves stay in their own private repositories: <https://github.com/JamesBerryman/crash> and <https://github.com/JamesBerryman/spyro>. This site does not contain their code. The CRASH pictures are mockups filled with fictional names and serials. The Spyro pictures are screenshots of the catalogue and show books only.
+The apps themselves stay in their own private repositories: <https://github.com/JamesBerryman/crash>, <https://github.com/JamesBerryman/spyro> and <https://github.com/JamesBerryman/kirby>. This site does not contain their code. The CRASH pictures are mockups filled with fictional names and serials. The Spyro pictures are screenshots of the catalogue and show books only. The Kirby pictures are screenshots of the booking form, the queue and a job, filled with fictional names and rooms.
 
 ## Header logo
 
