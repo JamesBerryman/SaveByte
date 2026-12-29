@@ -47,48 +47,49 @@
           <p class="lede">Kirby is a print and reprographics helpdesk designed for schools. Teachers log a print job, or report a printer fault. Reprographics move the jobs along. Management can check progress. It runs on Google Apps Script and Google Sheets, in the same way as CRASH.</p>
         </header>
 
-        <article class="project" id="kirby">
+        <article class="project kirby" id="kirby">
           <h2>Kirby</h2>
           <p class="stack">Print and reprographics helpdesk · Google Apps Script · Google Sheets</p>
           <div class="prose">
-            <p>Anyone signed in on the school Google Workspace can open the page and book a job. The form asks for a room, a category, print options when it is a print job, notes, and optional files. A print job also needs a date, and that date cannot be in the past. It can be delivered, or collected from the reprographics office.</p>
-            <p>New jobs start as New, with a ticket id. Staff search, filter and move them through In Progress, Half Term and Resolved. Half Term is a holding shelf for work that can wait. This version does not send email.</p>
+            <p>Anyone signed in on the school Google Workspace can open the page and book a job. The form asks for a room, a category, print options when it is a print job, notes, and files. A print job needs at least one document and a date, and that date cannot be in the past. It can be delivered, or collected from the reprographics office.</p>
+            <p>New jobs start as New, with a ticket id. Staff search, filter, sort and move them through In Progress, Half Term and Resolved. Half Term is a holding shelf for work that can wait. Files upload one at a time, which helps with a big exam pack. This version does not send email.</p>
           </div>
           <h3>Key features</h3>
           <ul class="feature-list">
-            <li>Book a print job, or report a fault such as a paper jam, print quality, toner, connectivity, or a new printer.</li>
+            <li>Book a print job, or report a fault such as a paper jam, a printer that is not printing, print quality, or toner.</li>
             <li>Set copies, single or double-sided, colour or black and white, paper size, stapling and hole-punching.</li>
             <li>A print job cannot be booked without a date needed.</li>
             <li>Choose delivery, with a place to take it, or collection from the reprographics office.</li>
+            <li>Attach up to 8 files. Each file can be up to 25 MB, and they upload one at a time.</li>
             <li>Staff move jobs through New, In Progress, Half Term and Resolved, and the dates are stamped the first time.</li>
+            <li>Sort the queue by Date needed, so the soonest jobs come first. Jobs with no date sit at the end.</li>
+            <li>Show every matching job in the queue, and keep the list reliable as the queue grows.</li>
+            <li>Archive old resolved jobs when staff choose to, so the Resolved list stays easier to work through.</li>
             <li>Uploaded files are kept with the ticket and linked from the queue.</li>
           </ul>
           <h3>Screens</h3>
-          <!--
-            No Kirby screenshots are in the Kirby repository yet.
-            Drop files here and replace the placeholders:
-            images/kirby-form.png  — the job logging page
-            images/kirby-queue.png — the staff queue
-          -->
           <div class="shots">
             <figure>
-              <div class="shot-placeholder">
-                <p><strong>Screenshot to come</strong></p>
-                <p>Job logging page</p>
-                <p>images/kirby-form.png</p>
+              <div class="shot-scroll" tabindex="0">
+                <img src="images/kirby-form.png" width="1440" height="1620" alt="Kirby booking form filled with sample data. Staff A is booking a print job for Room 1, with print options, a date needed, delivery to Room 1, and a demo PDF attached.">
               </div>
-              <figcaption>Job logging. Replace this box with images/kirby-form.png when a screenshot is ready.</figcaption>
+              <figcaption>Book a job: room, print options, date needed, and files.</figcaption>
             </figure>
             <figure>
-              <div class="shot-placeholder">
-                <p><strong>Screenshot to come</strong></p>
-                <p>Staff queue</p>
-                <p>images/kirby-queue.png</p>
+              <div class="shot-scroll" tabindex="0">
+                <img src="images/kirby-queue.png" width="1680" height="980" alt="Kirby staff queue with fictional tickets, rooms and staff names. Jobs are sorted by date needed, and the filters run from New to Resolved.">
               </div>
-              <figcaption>Queue. Replace this box with images/kirby-queue.png when a screenshot is ready.</figcaption>
+              <figcaption>Queue: search, filter, and sort by date needed.</figcaption>
+            </figure>
+            <figure>
+              <div class="shot-scroll" tabindex="0">
+                <img src="images/kirby-details.png" width="1680" height="1560" alt="Kirby job details for sample ticket K-006. The dialog shows Room 1, Staff A, print options, the date needed, delivery, notes, the attached file, and the booked date.">
+              </div>
+              <figcaption>Job details: status, print options, notes, files and dates.</figcaption>
             </figure>
           </div>
           <p>A demo is available on request. <a href="contact.html">Contact</a>.</p>
+          <p class="sample-note">The Kirby pictures use made-up names, rooms and ticket notes.</p>
         </article>
       </div>
     </main>

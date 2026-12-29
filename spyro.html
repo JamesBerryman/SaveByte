@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Spyro — SaveByte</title>
-    <meta name="description" content="CRASH tracks Chromebook repairs, assets, loans and storage. Spyro is a school library system for loans, returns and scanning.">
+    <meta name="description" content="Spyro is a school library system for loans, returns and scanning.">
     <meta name="theme-color" content="#0e4f4c">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="images/icon-32.png" type="image/png" sizes="32x32">
@@ -44,7 +44,7 @@
         <header class="page-intro">
           <p class="kicker"><span class="pixel" aria-hidden="true"></span> Projects</p>
           <h1>Tools built for the school day..</h1>
-          <p class="lede">Both apps are Google Apps Script web apps built on Google Sheets, with pupil records pulled from an MIS feed, so there's no extra server to run. The CRASH screenshots use made-up names and serial numbers, and the Spyro screenshots show book details only. On a phone, swipe sideways to see each screenshot in full.</p>
+          <p class="lede">These apps are Google Apps Script web apps built on Google Sheets, so there's no extra server to run. CRASH and Spyro pull pupil records from an MIS feed. The Spyro screenshots show book details only. On a phone, swipe sideways to see each screenshot in full.</p>
         </header>
 
         <article class="project spyro" id="spyro">
@@ -53,7 +53,7 @@
           <p class="stack">School library system · Google Apps Script ·</p>
           <div class="prose">
             <p>Spyro is the page the library desk works in. Staff search the catalogue, check a book out, and take it back by scanning the asset-tag sticker on that copy. The pupil list is pulled from your school MIS, including leavers, so a book can still be traced after someone has left.</p>
-            <p>Lending and returning stay on the front page. The staff area — dashboard, insights, stock audit, adding books, the full catalogue, pupil history, overdue emails and saved reports — opens for the signed-in Google account.</p>
+            <p>The catalogue stays open for browsing. Check out, return, undo and pupil search stay on the desk, and only for a signed-in staff account. The staff area — dashboard, insights, stock audit, adding books, the full catalogue, pupil history, overdue emails and saved reports — opens for that same staff account.</p>
           </div>
           <h3>Key features</h3>
           <ul class="feature-list">
@@ -64,8 +64,12 @@
             <li>Tie each loan and return to the asset tag on that copy, so a shared ISBN cannot clear the wrong book.</li>
             <li>Renew from the on-loan list. A book that is already overdue has to come back first.</li>
             <li>Add copies by looking up an ISBN, then scanning each asset tag. A stock audit can record that a sticker was seen without changing the loan.</li>
+            <li>Use Manual entry for a book that will not scan: type the asset tag, title and author, and save it in the same way as a scanned copy.</li>
             <li>Show the whole catalogue, pupil history, and leavers who still have books out.</li>
-            <li>Send overdue email as one message per family, and skip a book that was already emailed in the last week.</li>
+            <li>Keep one shared genre list, including Classic, so the catalogue and the staff tools use the same names.</li>
+            <li>Undo the last check-out or return at the desk, for a short time after it happens.</li>
+            <li>Run Check data to list spreadsheet problems, such as a duplicate asset tag, without changing any cell.</li>
+            <li>Turn overdue reminder emails on when the school is ready. Staff can preview who would be written to, send a small batch, and check the email log. One message still goes to each family.</li>
             <li>Scan with a USB scanner, or with the camera (including a photo when the live camera is blocked).</li>
             <li>Save an overdue report and an insights report back to the spreadsheet, ready to print or save as PDF.</li>
           </ul>

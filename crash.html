@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>CRASH — SaveByte</title>
-    <meta name="description" content="CRASH tracks Chromebook repairs, assets, loans and storage. Spyro is a school library system for loans, returns and scanning.">
+    <meta name="description" content="CRASH tracks Chromebook repairs, assets, loans and storage for schools.">
     <meta name="theme-color" content="#0e4f4c">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="images/icon-32.png" type="image/png" sizes="32x32">
@@ -44,7 +44,7 @@
         <header class="page-intro">
           <p class="kicker"><span class="pixel" aria-hidden="true"></span> Projects</p>
           <h1>Tools built for the school day..</h1>
-          <p class="lede">Both apps are Google Apps Script web apps built on Google Sheets, with pupil records pulled from an MIS feed, so there's no extra server to run. The CRASH screenshots use made-up names and serial numbers, and the Spyro screenshots show book details only. On a phone, swipe sideways to see each screenshot in full.</p>
+          <p class="lede">These apps are Google Apps Script web apps built on Google Sheets, so there's no extra server to run. CRASH and Spyro pull pupil records from an MIS feed. The CRASH screenshots use made-up names and serial numbers. On a phone, swipe sideways to see each screenshot in full.</p>
         </header>
 
         <article class="project crash" id="crash">
@@ -53,7 +53,7 @@
           <p class="stack">Chromebook Repair, Asset and Storage Hub · Google Apps Script ·</p>
           <div class="prose">
             <p>CRASH is the Chromebook register for the IT team. It shows who a device is assigned to, whether it is out on loan, which trolley or office it lives in, and what is booked in for repair. Google Admin device sync keeps serials, models, status and the last sign-in up to date. MIS supplies the pupil roll used when a machine is assigned.</p>
-            <p>Devices and repairs are limited to IT staff. Teachers get a separate lookup: search a pupil or a serial and see the device, the last sign-in, and whether it is in repair.</p>
+            <p>Devices and repairs are limited to IT staff. Teachers get a separate lookup: search a pupil or a serial and see the device, the last sign-in, and whether it is in repair. A pupil account sees a short page saying that lookup is not available.</p>
           </div>
           <h3>Key features</h3>
           <ul class="feature-list">
@@ -65,7 +65,11 @@
             <li>Move a repair through new, awaiting collection, awaiting payment, third party, and resolved, with booked, repaired and resolved dates.</li>
             <li>Open repair insights, and email a pupil’s tutor when a repair needs them.</li>
             <li>Note devices and pupils that keep coming back for repair.</li>
-            <li>Show the last Google Admin and MIS sync on the page, and keep a nightly backup.</li>
+            <li>Show the last Google Admin and MIS sync on the page, and keep a nightly backup. Each backup copy is locked to the owner only.</li>
+            <li>Send an alert if a sync fails, and mark a sync in red as overdue when it is more than a day old.</li>
+            <li>Set up missing CRASH tabs from the spreadsheet menu in one step, without clearing data that is already there.</li>
+            <li>Load the Devices and Repairs lists faster, and skip the timed refresh while the browser tab is hidden.</li>
+            <li>Keep staff actions to signed-in staff. A blank account cannot start a sync, a backup, or the teacher lookup.</li>
           </ul>
           <h3>Screens</h3>
           <div class="shots">
